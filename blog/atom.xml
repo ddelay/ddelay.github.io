@@ -2,11 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://lostnotch.com/blog/</id>
     <title>Lost Notch Blog</title>
-    <updated>2026-11-24T00:00:00.000Z</updated>
+    <updated>2026-12-02T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://lostnotch.com/blog/"/>
     <subtitle>Lost Notch Blog</subtitle>
     <icon>https://lostnotch.com/img/favicon.png</icon>
+    <entry>
+        <title type="html"><![CDATA[Castle Ravine Again]]></title>
+        <id>https://lostnotch.com/blog/castle-ravine-again/</id>
+        <link href="https://lostnotch.com/blog/castle-ravine-again/"/>
+        <updated>2026-12-02T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Castle Ravine, as described before, is on the north side of Mt. Jefferson. Some of the best views of the ravine are from Castle Trail which climbs Castellated Ridge on the west side of the ravine. Here is a view of the ravine headwall from the lowest perch on Castle Trail.]]></summary>
+        <content type="html"><![CDATA[<p>Castle Ravine, <a class="" href="https://lostnotch.com/blog/castle-ravine/">as described before</a>, is on the north side of Mt. Jefferson. Some of the best views of the ravine are from Castle Trail which climbs Castellated Ridge on the west side of the ravine. Here is a view of the ravine headwall from the lowest perch on Castle Trail.</p>
+<p><img decoding="async" loading="lazy" alt="Castle Ravine" src="https://lostnotch.com/assets/images/01-d47c46e9f771cc43dbf9223ed80db92d.jpg" width="1200" height="800" class="img_ev3q"></p>
+<!-- -->
+<p>The same spot has a good view north to the Kilkenny Ridge.</p>
+<p><img decoding="async" loading="lazy" alt="North" src="https://lostnotch.com/assets/images/02-f73344ea4a0073667e9857084fb96257.jpg" width="1200" height="800" class="img_ev3q"></p>
+<p>But the ravine itself is the star of the show. Here's another look at the headwall.</p>
+<p><img decoding="async" loading="lazy" alt="Castle Ravine" src="https://lostnotch.com/assets/images/03-1a36a1455e3e21c8a54481d0561a6126.jpg" width="1250" height="750" class="img_ev3q"></p>]]></content>
+        <author>
+            <name>Lost Notch Caretaker</name>
+            <uri>/caretaker</uri>
+        </author>
+        <category label="Winter" term="Winter"/>
+        <category label="White Mountains" term="White Mountains"/>
+        <category label="Northern Presidentials" term="Northern Presidentials"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Mt. Tremont]]></title>
         <id>https://lostnotch.com/blog/mt-tremont/</id>
@@ -424,29 +445,6 @@ chisels - <em>whose incessant chink you heard</em> - &amp; they had but little l
             <uri>/caretaker</uri>
         </author>
         <category label="Spring" term="Spring"/>
-        <category label="Waterville Region" term="Waterville Region"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Red Hill]]></title>
-        <id>https://lostnotch.com/blog/red-hill/</id>
-        <link href="https://lostnotch.com/blog/red-hill/"/>
-        <updated>2025-02-12T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Red Hill in Moultonborough is a pleasant winter hike. The summit is mostly tree covered, but there are good views from the top of the fire tower.]]></summary>
-        <content type="html"><![CDATA[<p>Red Hill in Moultonborough is a pleasant winter hike. The summit is mostly tree covered, but there are good views from the top of the fire tower.</p>
-<div class="text--center"><p><img decoding="async" loading="lazy" alt="Fire Tower" src="https://lostnotch.com/assets/images/01-06ad617bc0d92e1bfec4791e796a87b6.jpg" width="512" height="640" class="img_ev3q"></p></div>
-<!-- -->
-<p>Although getting to the summit can be warm work, you need to bundle up before climbing the steps of the tower. This is especially true on a windy day.</p>
-<div class="text--center"><p><img decoding="async" loading="lazy" alt="Climbing the Tower" src="https://lostnotch.com/assets/images/02-57d21927ac79f3db7bf1012b5e5b31b7.jpg" width="512" height="640" class="img_ev3q"></p></div>
-<p>You are rewarded by this view of Squam Lakes to the west.</p>
-<p><img decoding="async" loading="lazy" alt="West" src="https://lostnotch.com/assets/images/03-5bf6e3ded231552d762c478218877d68.jpg" width="1250" height="750" class="img_ev3q"></p>
-<p>And to the northeast, is the unmistakeable shape of Mt. Chocorua.</p>
-<p><img decoding="async" loading="lazy" alt="Chocorua" src="https://lostnotch.com/assets/images/04-e3111c2ccc79af65b2f8bf9a59591fa3.jpg" width="1200" height="800" class="img_ev3q"></p>
-<p>Those are just two examples. The tower offers more views at almost every point of the compass.</p>]]></content>
-        <author>
-            <name>Lost Notch Caretaker</name>
-            <uri>/caretaker</uri>
-        </author>
-        <category label="Winter" term="Winter"/>
         <category label="Waterville Region" term="Waterville Region"/>
     </entry>
 </feed>
