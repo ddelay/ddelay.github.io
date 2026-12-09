@@ -2,11 +2,35 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://lostnotch.com/blog/</id>
     <title>Lost Notch Blog</title>
-    <updated>2026-12-02T00:00:00.000Z</updated>
+    <updated>2026-12-08T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://lostnotch.com/blog/"/>
     <subtitle>Lost Notch Blog</subtitle>
     <icon>https://lostnotch.com/img/favicon.png</icon>
+    <entry>
+        <title type="html"><![CDATA[Iron Mountain]]></title>
+        <id>https://lostnotch.com/blog/iron-mountain/</id>
+        <link href="https://lostnotch.com/blog/iron-mountain/"/>
+        <updated>2026-12-08T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Iron Mountain Trail doesn't make you wait for views. Less than 0.1 miles from the trailhead, you get a good look at Carter Notch from an open field.]]></summary>
+        <content type="html"><![CDATA[<p>Iron Mountain Trail doesn't make you wait for views. Less than 0.1 miles from the trailhead, you get a good look at Carter Notch from an open field.</p>
+<p><img decoding="async" loading="lazy" alt="Carter Notch" src="https://lostnotch.com/assets/images/01-dfa3fcf6631b7370f8613c2d6c7ce00e.jpg" width="1200" height="800" class="img_ev3q"></p>
+<!-- -->
+<p>If you are lucky, you can also see Mt. Washington. Of course, sometimes it stays in the clouds.</p>
+<p><img decoding="async" loading="lazy" alt="Washington" src="https://lostnotch.com/assets/images/02-e6893eb0a2d971ac29d493d7f137e76d.jpg" width="1250" height="750" class="img_ev3q"></p>
+<p>If you want more views, you need to climb over the summit of Iron Mountain, and down (300 feet in elevation) to some beautiful south facing ledges.</p>
+<p><img decoding="async" loading="lazy" alt="South Ledges" src="https://lostnotch.com/assets/images/03-e4b3ab80614ae24e22ad05306988fe07.jpg" width="1200" height="800" class="img_ev3q"></p>
+<p>From there you can see Kearsarge North to the east.</p>
+<p><img decoding="async" loading="lazy" alt="Kearsarge North" src="https://lostnotch.com/assets/images/04-1cd403e0f8280fccc49a4096d4ae1df1.jpg" width="1200" height="800" class="img_ev3q"></p>
+<p>You can also see Mt. Willey to the west and all the points in between. It's a wonderful hike for moderate effort.</p>]]></content>
+        <author>
+            <name>Lost Notch Caretaker</name>
+            <uri>/caretaker</uri>
+        </author>
+        <category label="Winter" term="Winter"/>
+        <category label="White Mountains" term="White Mountains"/>
+        <category label="Washington Region" term="Washington Region"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Castle Ravine Again]]></title>
         <id>https://lostnotch.com/blog/castle-ravine-again/</id>
@@ -424,27 +448,5 @@ chisels - <em>whose incessant chink you heard</em> - &amp; they had but little l
         <category label="Summer" term="Summer"/>
         <category label="White Mountains" term="White Mountains"/>
         <category label="Washington Region" term="Washington Region"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[West and East Rattlesnake Mountains]]></title>
-        <id>https://lostnotch.com/blog/rattlesnakes/</id>
-        <link href="https://lostnotch.com/blog/rattlesnakes/"/>
-        <updated>2025-05-27T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[West Rattlesnake, in Holderness, is well know for its breathtaking views of Squam Lakes and beyond. (That's Gunstock Mountain near the center of the horizon.)]]></summary>
-        <content type="html"><![CDATA[<p>West Rattlesnake, in Holderness, is well know for its breathtaking views of Squam Lakes and beyond. (That's Gunstock Mountain near the center of the horizon.)</p>
-<p><img decoding="async" loading="lazy" alt="Squam Lakes" src="https://lostnotch.com/assets/images/01-fb5f15c5a49de505003c02de8cba3163.jpg" width="1250" height="750" class="img_ev3q"></p>
-<!-- -->
-<p>The spring colors are vibrant all around the cove at the foot of West Rattlesnake.</p>
-<p><img decoding="async" loading="lazy" alt="Cove" src="https://lostnotch.com/assets/images/02-fb0cc163005ec85e3af676553a9bea98.jpg" width="1200" height="800" class="img_ev3q"></p>
-<p>Just one mile away via Ridge Trail, East Rattlesnake has some amazing views too. Here's a look at Red Hill from East Rattlesnake.</p>
-<p><img decoding="async" loading="lazy" alt="Red Hill" src="https://lostnotch.com/assets/images/03-6517aa7f0ec7ff4151ba744b86567fac.jpg" width="1200" height="800" class="img_ev3q"></p>
-<p>This time of year, East Rattlesnake is great place to watch small boats navigate around the myriad islands of Squam Lakes.</p>
-<p><img decoding="async" loading="lazy" alt="Squam Lakes Again" src="https://lostnotch.com/assets/images/04-f131e5594a3ff75b0e49d5ee834c716c.jpg" width="1200" height="800" class="img_ev3q"></p>]]></content>
-        <author>
-            <name>Lost Notch Caretaker</name>
-            <uri>/caretaker</uri>
-        </author>
-        <category label="Spring" term="Spring"/>
-        <category label="Waterville Region" term="Waterville Region"/>
     </entry>
 </feed>
