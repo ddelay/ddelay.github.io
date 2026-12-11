@@ -20,12 +20,12 @@
 <p><img decoding="async" loading="lazy" alt="Washington" src="https://lostnotch.com/assets/images/02-e6893eb0a2d971ac29d493d7f137e76d.jpg" width="1250" height="750" class="img_ev3q"></p>
 <p>If you want more views, you need to climb over the summit of Iron Mountain, and down (300 feet in elevation) to some beautiful south facing ledges.</p>
 <p><img decoding="async" loading="lazy" alt="South Ledges" src="https://lostnotch.com/assets/images/03-e4b3ab80614ae24e22ad05306988fe07.jpg" width="1200" height="800" class="img_ev3q"></p>
-<p>From there you can see Kearsarge North to the east.</p>
+<p>From there you can see <a class="" href="https://lostnotch.com/blog/kearsarge-north/">Kearsarge North</a> to the east.</p>
 <p><img decoding="async" loading="lazy" alt="Kearsarge North" src="https://lostnotch.com/assets/images/04-1cd403e0f8280fccc49a4096d4ae1df1.jpg" width="1200" height="800" class="img_ev3q"></p>
 <p>You can also see Mt. Willey to the west and all the points in between. It's a wonderful hike for moderate effort.</p>]]></content>
         <author>
             <name>Lost Notch Caretaker</name>
-            <uri>/caretaker</uri>
+            <uri>/caretaker/</uri>
         </author>
         <category label="Winter" term="Winter"/>
         <category label="White Mountains" term="White Mountains"/>
@@ -46,7 +46,7 @@
 <p><img decoding="async" loading="lazy" alt="Castle Ravine" src="https://lostnotch.com/assets/images/03-1a36a1455e3e21c8a54481d0561a6126.jpg" width="1250" height="750" class="img_ev3q"></p>]]></content>
         <author>
             <name>Lost Notch Caretaker</name>
-            <uri>/caretaker</uri>
+            <uri>/caretaker/</uri>
         </author>
         <category label="Winter" term="Winter"/>
         <category label="White Mountains" term="White Mountains"/>
@@ -66,7 +66,7 @@
 <p>There are only a few trails winding through this area. Hancock Notch Trail passes between Mt. Huntington and the Hancocks. Sawyer Pond Trail provides access to the ponds. There are no trails up Greens Cliff and Mt. Huntington. Even the Hancocks were officially trailless until the Hancock Loop Trail opened in the 1960s.</p>]]></content>
         <author>
             <name>Lost Notch Caretaker</name>
-            <uri>/caretaker</uri>
+            <uri>/caretaker/</uri>
         </author>
         <category label="Fall" term="Fall"/>
         <category label="White Mountains" term="White Mountains"/>
@@ -87,7 +87,7 @@
 <p><img decoding="async" loading="lazy" alt="Bluer" src="https://lostnotch.com/assets/images/03-ee8c99913e617621d1cf103bd7b12b3b.jpg" width="1250" height="750" class="img_ev3q"></p>]]></content>
         <author>
             <name>Lost Notch Caretaker</name>
-            <uri>/caretaker</uri>
+            <uri>/caretaker/</uri>
         </author>
         <category label="Fall" term="Fall"/>
         <category label="White Mountains" term="White Mountains"/>
@@ -110,7 +110,7 @@
 <p><img decoding="async" loading="lazy" alt="Juniper" src="https://lostnotch.com/assets/images/04-e1c128d7dd067763e036ed5b7e2eee8c.jpg" width="1000" height="800" class="img_ev3q"></p>]]></content>
         <author>
             <name>Lost Notch Caretaker</name>
-            <uri>/caretaker</uri>
+            <uri>/caretaker/</uri>
         </author>
         <category label="Fall" term="Fall"/>
         <category label="White Mountains" term="White Mountains"/>
@@ -133,7 +133,7 @@
 <p>And these are just the waterfalls with names. There are many unnamed rills and falls along Snyder Brook too.</p>]]></content>
         <author>
             <name>Lost Notch Caretaker</name>
-            <uri>/caretaker</uri>
+            <uri>/caretaker/</uri>
         </author>
         <category label="Fall" term="Fall"/>
         <category label="White Mountains" term="White Mountains"/>
@@ -156,7 +156,7 @@
 <p>Tamaracks are common in New Hampshire, but they almost never dominate the landscape. It's always a pleasant surprise to catch the tamarack show after most hardwoods have dropped their leaves.</p>]]></content>
         <author>
             <name>Lost Notch Caretaker</name>
-            <uri>/caretaker</uri>
+            <uri>/caretaker/</uri>
         </author>
         <category label="Fall" term="Fall"/>
         <category label="White Mountains" term="White Mountains"/>
@@ -177,7 +177,7 @@
 <p><img decoding="async" loading="lazy" alt="sandwich-mountain" src="https://lostnotch.com/assets/images/top-of-falls-98808d350d1ef0b5d3197c862a481bb9.jpg" width="1250" height="750" class="img_ev3q"></p>]]></content>
         <author>
             <name>Lost Notch Caretaker</name>
-            <uri>/caretaker</uri>
+            <uri>/caretaker/</uri>
         </author>
         <category label="Fall" term="Fall"/>
         <category label="White Mountains" term="White Mountains"/>
@@ -199,7 +199,7 @@
 <p><img decoding="async" loading="lazy" alt="sandwich-mountain" src="https://lostnotch.com/assets/images/sandwich-mountain-ae8a37cb441625af14454240919d082c.jpg" width="1200" height="800" class="img_ev3q"></p>]]></content>
         <author>
             <name>Lost Notch Caretaker</name>
-            <uri>/caretaker</uri>
+            <uri>/caretaker/</uri>
         </author>
         <category label="Fall" term="Fall"/>
         <category label="White Mountains" term="White Mountains"/>
@@ -220,7 +220,7 @@
 <p><img decoding="async" loading="lazy" alt="Looking north" src="https://lostnotch.com/assets/images/maine-8b4c8be52fa4abcec11fae4ccdfc0bd3.jpg" width="1250" height="750" class="img_ev3q"></p>]]></content>
         <author>
             <name>Lost Notch Caretaker</name>
-            <uri>/caretaker</uri>
+            <uri>/caretaker/</uri>
         </author>
         <category label="Fall" term="Fall"/>
         <category label="White Mountains" term="White Mountains"/>
@@ -242,11 +242,33 @@
 <p><img decoding="async" loading="lazy" alt="South end" src="https://lostnotch.com/assets/images/03-79cd2b440fd3925e1f81f63ceeeca690.jpg" width="1200" height="800" class="img_ev3q"></p>]]></content>
         <author>
             <name>Lost Notch Caretaker</name>
-            <uri>/caretaker</uri>
+            <uri>/caretaker/</uri>
         </author>
         <category label="Summer" term="Summer"/>
         <category label="White Mountains" term="White Mountains"/>
         <category label="Waterville Region" term="Waterville Region"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Shelburne Moriah]]></title>
+        <id>https://lostnotch.com/blog/shelburne-moriah/</id>
+        <link href="https://lostnotch.com/blog/shelburne-moriah/"/>
+        <updated>2026-08-12T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Shelburne Moriah is a flat-topped mountain just off the Appalachian Trail. Not to be confused with its neighbor, Mt. Moriah, Shelburne Moriah is one of the real gems of the NH52WAV list. This is a view of Shelburne Moriah from Mt. Moriah.]]></summary>
+        <content type="html"><![CDATA[<p>Shelburne Moriah is a flat-topped mountain just off the Appalachian Trail. Not to be confused with its neighbor, Mt. Moriah, Shelburne Moriah is one of the real gems of the <a href="https://4000footers.com/list_52wav.shtml" target="_blank" rel="noopener noreferrer" class="">NH52WAV</a> list. This is a view of Shelburne Moriah from Mt. Moriah.</p>
+<p><img decoding="async" loading="lazy" alt="Shelburne Moriah" src="https://lostnotch.com/assets/images/01-ea27a2c4b26dbc285a1ac50c67e44015.jpg" width="1200" height="800" class="img_ev3q"></p>
+<!-- -->
+<p>The summit of Shelburne Moriah is open ledge with krummholz.</p>
+<p><img decoding="async" loading="lazy" alt="Summit" src="https://lostnotch.com/assets/images/02-7d71c9747af946a1b2f3d245d60be483.jpg" width="1200" height="800" class="img_ev3q"></p>
+<p>The ledges offer views toward the south, west and north. This view into the Wild River Wilderness (south) is particularly gorgeous.</p>
+<p><img decoding="async" loading="lazy" alt="Wild River Wilderness" src="https://lostnotch.com/assets/images/03-48b83081add7eac9993b804eabcca875.jpg" width="1200" height="800" class="img_ev3q"></p>]]></content>
+        <author>
+            <name>Lost Notch Caretaker</name>
+            <uri>/caretaker/</uri>
+        </author>
+        <category label="Summer" term="Summer"/>
+        <category label="White Mountains" term="White Mountains"/>
+        <category label="Carter Region" term="Carter Region"/>
+        <category label="Appalachian Trail" term="Appalachian Trail"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Monadnock Summit Bog]]></title>
@@ -265,7 +287,7 @@
 <div class="text--center"><p><img decoding="async" loading="lazy" alt="Fall" src="https://lostnotch.com/assets/images/07-06a703a32eebf8ce2e6df2427115d782.jpg" width="512" height="640" class="img_ev3q"></p></div>]]></content>
         <author>
             <name>Lost Notch Caretaker</name>
-            <uri>/caretaker</uri>
+            <uri>/caretaker/</uri>
         </author>
         <category label="Summer" term="Summer"/>
         <category label="Mt. Monadnock" term="Mt. Monadnock"/>
@@ -285,7 +307,7 @@
 <p><img decoding="async" loading="lazy" alt="Piper Trail" src="https://lostnotch.com/assets/images/piper-3243053267fc520c607711c6967806e5.jpg" width="1200" height="800" class="img_ev3q"></p>]]></content>
         <author>
             <name>Lost Notch Caretaker</name>
-            <uri>/caretaker</uri>
+            <uri>/caretaker/</uri>
         </author>
         <category label="Spring" term="Spring"/>
         <category label="White Mountains" term="White Mountains"/>
@@ -312,7 +334,7 @@ chisels - <em>whose incessant chink you heard</em> - &amp; they had but little l
 <p><img decoding="async" loading="lazy" alt="Engravings" src="https://lostnotch.com/assets/images/03-8fc3eff5bcb81c81fc90a572140bf3e0.jpg" width="1200" height="800" class="img_ev3q"></p>]]></content>
         <author>
             <name>Lost Notch Caretaker</name>
-            <uri>/caretaker</uri>
+            <uri>/caretaker/</uri>
         </author>
         <category label="Spring" term="Spring"/>
         <category label="Mt. Monadnock" term="Mt. Monadnock"/>
@@ -332,7 +354,7 @@ chisels - <em>whose incessant chink you heard</em> - &amp; they had but little l
 <p>I avoid Artist's Bluff and the crowds in the fall, but I understand the appeal. It's a quick, easy hike with a fantastic view. Just remember, the view is there all year round.</p>]]></content>
         <author>
             <name>Lost Notch Caretaker</name>
-            <uri>/caretaker</uri>
+            <uri>/caretaker/</uri>
         </author>
         <category label="Winter" term="Winter"/>
         <category label="White Mountains" term="White Mountains"/>
@@ -353,7 +375,7 @@ chisels - <em>whose incessant chink you heard</em> - &amp; they had but little l
 <p><img decoding="async" loading="lazy" alt="From North Moat" src="https://lostnotch.com/assets/images/03-5cb92665d43628bece527a807916b80b.jpg" width="1200" height="800" class="img_ev3q"></p>]]></content>
         <author>
             <name>Lost Notch Caretaker</name>
-            <uri>/caretaker</uri>
+            <uri>/caretaker/</uri>
         </author>
         <category label="Fall" term="Fall"/>
         <category label="White Mountains" term="White Mountains"/>
@@ -375,7 +397,7 @@ chisels - <em>whose incessant chink you heard</em> - &amp; they had but little l
 <p><img decoding="async" loading="lazy" alt="Mt. Jefferson" src="https://lostnotch.com/assets/images/03-20e66426b5e26cae595870b39bdff65e.jpg" width="1200" height="800" class="img_ev3q"></p>]]></content>
         <author>
             <name>Lost Notch Caretaker</name>
-            <uri>/caretaker</uri>
+            <uri>/caretaker/</uri>
         </author>
         <category label="Summer" term="Summer"/>
         <category label="White Mountains" term="White Mountains"/>
@@ -398,7 +420,7 @@ chisels - <em>whose incessant chink you heard</em> - &amp; they had but little l
 <p>The main trails around the ravine are Castle Trail, Castle Ravine Trail, and Israel Ridge Trail. You can combine the main trails with various connecting trails to make many interesting routes.</p>]]></content>
         <author>
             <name>Lost Notch Caretaker</name>
-            <uri>/caretaker</uri>
+            <uri>/caretaker/</uri>
         </author>
         <category label="Summer" term="Summer"/>
         <category label="White Mountains" term="White Mountains"/>
@@ -419,34 +441,11 @@ chisels - <em>whose incessant chink you heard</em> - &amp; they had but little l
 <p><img decoding="async" loading="lazy" alt="Piper Trail" src="https://lostnotch.com/assets/images/05-e596429132dc8aaec0e69ea8c3c3fada.jpg" width="2400" height="1600" class="img_ev3q"></p>]]></content>
         <author>
             <name>Lost Notch Caretaker</name>
-            <uri>/caretaker</uri>
+            <uri>/caretaker/</uri>
         </author>
         <category label="Summer" term="Summer"/>
         <category label="White Mountains" term="White Mountains"/>
         <category label="Franconia Region" term="Franconia Region"/>
         <category label="Appalachian Trail" term="Appalachian Trail"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Alpine Garden]]></title>
-        <id>https://lostnotch.com/blog/alpine-garden/</id>
-        <link href="https://lostnotch.com/blog/alpine-garden/"/>
-        <updated>2025-06-09T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[The Alpine Garden is an area above treeline on Mt. Washington's eastern slope between Tuckerman Ravine and Huntington Ravine. It's a place where several varieties of alpine plants produce flowers in June and into July. June 9 is early for the flowers of some varieties, but Lapland Rosebay (pink) and Diapensia (white) are blooming on the edge of Tuckerman Ravine.]]></summary>
-        <content type="html"><![CDATA[<p>The Alpine Garden is an area above treeline on Mt. Washington's eastern slope between Tuckerman Ravine and Huntington Ravine. It's a place where several varieties of alpine plants produce flowers in June and into July. June 9 is early for the flowers of some varieties, but Lapland Rosebay (pink) and Diapensia (white) are blooming on the edge of Tuckerman Ravine.</p>
-<p><img decoding="async" loading="lazy" alt="The edge of Tuckerman Ravine" src="https://lostnotch.com/assets/images/edge-of-tuckerman-b6614f8ac285e2ad126170407451d5a4.jpg" width="1200" height="800" class="img_ev3q"></p>
-<!-- -->
-<p>The high winds of the Alpine Garden cause the stunted trees to twist into strange shapes or Krummholz.</p>
-<p><img decoding="async" loading="lazy" alt="Krummholz" src="https://lostnotch.com/assets/images/krummholz-39093cf8f56ad4176f1ffc56f4143c6e.jpg" width="1200" height="800" class="img_ev3q"></p>
-<p>Despite the difficult conditions, Alpine Azalea is thriving. This plant is in a little nook on the leeward side of a small rock.</p>
-<p><img decoding="async" loading="lazy" alt="Alpine Azalea" src="https://lostnotch.com/assets/images/alpine-azalea-7faa4d87705714373bd2807d81b836fa.jpg" width="1000" height="800" class="img_ev3q"></p>
-<p>And there are large patches of Diapensia and Lapland Rosebay everywhere you look.</p>
-<p><img decoding="async" loading="lazy" alt="Alpine Garden" src="https://lostnotch.com/assets/images/garden-5b9c0270e4d59a7094944370ee38a033.jpg" width="1000" height="800" class="img_ev3q"></p>]]></content>
-        <author>
-            <name>Lost Notch Caretaker</name>
-            <uri>/caretaker</uri>
-        </author>
-        <category label="Summer" term="Summer"/>
-        <category label="White Mountains" term="White Mountains"/>
-        <category label="Washington Region" term="Washington Region"/>
     </entry>
 </feed>
